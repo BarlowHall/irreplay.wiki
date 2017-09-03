@@ -6,7 +6,7 @@ I made this utility for use on a Raspberry Pi for use controlling a set-top box.
 
 **_WARNING_: I have only tested this utility with jessie and jessie lite.**
 
-Installation Instructions can be found [here](https://github.com/BarlowHall/irreplay/wiki/How-to-install).
+Installation Instructions can be found [here](https://github.com/BarlowHall/irreplay/wiki/installation-instructions).
 
 ### Dependancies:  
 #### 1. lirc  
