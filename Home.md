@@ -2,7 +2,7 @@
 
 irreplay is a commandline utility that uses lirc (Linux Infared Remote Control) to learn IR remote control button  
 presses (using lirc's `irrecord` to do so).  
-I made this utility for use on a Raspberry Pi for use controlling a set-top box.
+I made this utility for use on a Raspberry Pi for controlling a set-top box.
 
 **_WARNING_: I have only tested this utility with jessie and jessie lite.**
 
