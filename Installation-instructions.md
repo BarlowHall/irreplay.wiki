@@ -1,7 +1,7 @@
 ## Instructions
 
 This is a simple set of instructions to install the irreplay utility.  
-I assume that you are using a Raspberry Pi and your username is "pi".
+I assume that you are using a Raspberry Pi and your username is "pi" but this should work with ubuntu aswell.
 
 ### Setup lirc:  
 - Update and install lirc:
